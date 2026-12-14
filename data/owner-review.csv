@@ -1,0 +1,23 @@
+id,brand,name,code,finish,reference_rgb,lookup_url,code_confidence,candidate_rgb,revision,sun,shade,owner
+1000,BMW,Isle of Man Green,C4G,metallic,036358,https://individual.bmw-m.com/F74-31GH-C4G,refinish match,,,,,pending
+1001,BMW,Portimao Blue,C31,metallic,1b4a8e,https://www.paintcolourchart.com/cars/008/serie-4.html,refinish match,,,,,pending
+1003,BMW,Alpine White,300,solid,f2f0eb,https://www.paintcolourchart.com/cars/008/serie-4.html,catalog only,,,,,pending
+1004,BMW,Laguna Seca Blue,448,solid,0088c8,https://www.paintcolourchart.com/cars/008/serie-4.html,catalog only,,,,,pending
+1005,BMW,Yas Marina Blue,B68,metallic,67a9d1,https://www.paintcolourchart.com/cars/008/serie-4.html,refinish match,,,,,pending
+1006,BMW,Black Sapphire Metallic,475,metallic,151719,https://www.rmpaint.com/data/sites/rm/files/2025-04/Schemi%20Colori%20Auto%20R-M%202024.pdf#page=11,refinish match,,,,,pending
+1007,BMW,Sao Paulo Yellow,C4H,solid,d5e500,https://www.paintcolourchart.com/cars/008/serie-4.html,catalog only,,,,,pending
+1008,BMW,Austin Yellow,B67,metallic,c6a724,https://www.paintcolourchart.com/cars/008/serie-4.html,refinish match,,,,,pending
+1010,BMW,Tanzanite Blue II,C3Z,metallic,132b52,https://www.paintcolourchart.com/cars/008/serie-4.html,catalog only,,,,,pending
+1011,BMW,Toronto Red,C3G,metallic,b42331,https://www.rmpaint.com/data/sites/rm/files/2025-04/Schemi%20Colori%20Auto%20R-M%202024.pdf#page=11,refinish match,,,,,pending
+1012,BMW,Sunset Orange,C1X,metallic,c65d27,https://www.paintcolourchart.com/cars/008/serie-4.html,catalog only,,,,,pending
+1013,BMW,Dravit Grey,C36,metallic,5e625f,https://www.rmpaint.com/data/sites/rm/files/2025-04/Schemi%20Colori%20Auto%20R-M%202024.pdf#page=11,refinish match,,,,,pending
+1014,BMW,Skyscraper Grey,C4W,metallic,939a9e,https://www.paintcolourchart.com/cars/008/serie-4.html,catalog only,,,,,pending
+1015,BMW,Thundernight Metallic,C56,metallic,4c3268,https://www.paintcolourchart.com/cars/008/serie-4.html,catalog only,,,,,pending
+1017,BMW,Aventurin Red,C57,metallic,682d35,https://www.paintcolourchart.com/cars/008/serie-4.html,catalog only,,,,,pending
+1018,BMW,Fire Orange,U94,solid,e65011,https://www.paintcolourchart.com/cars/008/serie-4.html,catalog only,,,,,pending
+1344,Aston Martin,Racing Green,1140D,metallic,174f46,https://chipex.co.uk/brands/aston-martin/all-models/,check suffix,,,,,pending
+1345,Aston Martin,Satin Racing Green,unresolved,satin,244d44,https://chipex.co.uk/brands/aston-martin/all-models/,unresolved,,,,,pending
+1356,Aston Martin,Cinnabar Orange,5189D,metallic,b55929,https://chipex.co.uk/brands/aston-martin/all-models/,check suffix,,,,,pending
+1357,Aston Martin,Arizona Bronze,5172D,metallic,7d6148,https://chipex.co.uk/brands/aston-martin/all-models/,check suffix,,,,,pending
+1358,Aston Martin,Apex Grey,6244B,metallic,424c52,https://chipex.co.uk/brands/aston-martin/all-models/,check suffix,,,,,pending
+1361,Aston Martin,Satin Titanium Silver,unresolved,satin,aeb4b2,https://chipex.co.uk/brands/aston-martin/all-models/,unresolved,,,,,pending
