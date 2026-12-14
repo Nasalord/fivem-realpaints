@@ -8,7 +8,7 @@ print=function(msg) warnings[#warnings+1]=tostring(msg) end
 local invalid=A.optional({gta='abc',pearl=161,status='bad'},'fixture')
 assert(next(invalid)==nil and #warnings==3)
 local opt=A.optional({gta='03502f',pearl=0,status='reviewed'},'good')
-assert(opt.gta=='03502f' and opt.pearl==0 and opt.status=='reviewed')
+assert(opt.gta=='03502f' and opt.pearl==nil and opt.status=='reviewed')
 assert(A.optional({gta='AABBCC'},'upper').gta=='aabbcc')
 local rgb=A.colour({gta=opt.gta,hex='036358'})
 assert(rgb[1]==3 and rgb[2]==80 and rgb[3]==47,'calibrated gta preferred')
@@ -41,9 +41,13 @@ assert(calls[4].name=='secondary' and calls[#calls].args[2]==53 and calls[#calls
 calls={}
 paint.pearl=0
 assert(A.applyVehicle(9,paint,'primary'))
-assert(calls[2].args[4]==0 and calls[#calls].args[2]==0,'explicit zero permitted')
+assert(calls[2].args[4]==47 and calls[#calls].args[2]==47,'zero preserves prior pearl')
 assert(not A.applyVehicle(9,paint,'unknown'))
 local mods={pearlescentColor=75,paintType2=1,color2={7,8,9}}
+for _,bad in ipairs({0,-1,0.5,161,'1'}) do
+  paint.pearl=bad
+  assert(A.saveMods(mods,paint,'primary').pearlescentColor==75)
+end
 paint.pearl=nil
 A.saveMods(mods,paint,'primary')
 assert(mods.pearlescentColor==75 and mods.paintType1==2 and mods.paintType2==1)

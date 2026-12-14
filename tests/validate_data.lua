@@ -13,7 +13,7 @@ for _,brand in ipairs(RealPaintsData) do
     end
     if colour.pearl~=nil then
       assert(type(colour.pearl)=='number' and colour.pearl%1==0
-        and colour.pearl>=0 and colour.pearl<=160)
+        and colour.pearl>=1 and colour.pearl<=160)
     end
     if colour.source~=nil then
       assert(type(colour.source)=='string' and #colour.source<=120)

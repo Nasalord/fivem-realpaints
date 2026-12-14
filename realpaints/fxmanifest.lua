@@ -4,7 +4,7 @@ lua54 'yes'
 
 name 'realpaints'
 description 'Real-world factory paints: usable spray can item and /realpaint command'
-version '1.1.0'
+version '1.1.1'
 
 dependencies {
   'qb-core',
