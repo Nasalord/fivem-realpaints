@@ -8,6 +8,12 @@ local function rgb(hex)
   return { tonumber(hex:sub(1, 2), 16), tonumber(hex:sub(3, 4), 16), tonumber(hex:sub(5, 6), 16) }
 end
 
+local function pearlIndex(value)
+  if type(value) == 'number' and value >= 1 and value <= 160 and value % 1 == 0 then
+    return value
+  end
+end
+
 -- Optional metadata is never allowed to invalidate or renumber the paint itself.
 function A.optional(entry, label)
   local result = {}
@@ -16,8 +22,7 @@ function A.optional(entry, label)
     else print(('[realpaints] invalid gta for %s; ignored'):format(tostring(label))) end
   end
   if entry.pearl ~= nil then
-    if type(entry.pearl) == 'number' and entry.pearl == math.floor(entry.pearl)
-        and entry.pearl >= 0 and entry.pearl <= 160 then
+    if pearlIndex(entry.pearl) then
       result.pearl = entry.pearl
     else print(('[realpaints] invalid pearl for %s; ignored'):format(tostring(label))) end
   end
@@ -43,14 +48,14 @@ function A.saveMods(mods, paint, part)
     mods.color2 = { paint.rgb[1], paint.rgb[2], paint.rgb[3] }
     mods.paintType2 = paint.finish
   end
-  if paint.pearl ~= nil then mods.pearlescentColor = paint.pearl end
+  if pearlIndex(paint.pearl) then mods.pearlescentColor = paint.pearl end
   return mods
 end
 
 function A.applyVehicle(vehicle, paint, part)
   if part ~= 'primary' and part ~= 'secondary' and part ~= 'both' then return false end
   local pearl, wheel = GetVehicleExtraColours(vehicle)
-  local keep = paint.pearl ~= nil and paint.pearl or pearl
+  local keep = pearlIndex(paint.pearl) or pearl
   SetVehicleModKit(vehicle, 0)
   local r, g, b = paint.rgb[1], paint.rgb[2], paint.rgb[3]
   if part == 'primary' or part == 'both' then
